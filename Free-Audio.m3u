@@ -1,0 +1,97 @@
+#EXTM3U
+#EXTINF:-1,Anis FM
+http://anisfm.ddns.net
+#EXTINF:-1,Anis FM 2
+http://anisfm2.ddns.net
+@iiNEYMAR 
+#EXTINF:-1,Anis FM 3
+http://anisfm3.ddns.net
+#EXTINF:-1,Anis FM (Ali)
+http://sportify-live.ddns.net:6911/anis1/mpegts
+#EXTINF:-1,Anis FM 2 (Ali)
+http://sportify-live.ddns.net:6911/anis1/mpegts
+@iiNEYMAR 
+#EXTINF:-1,Anis FM 3 (Ali)
+http://sportify-live.ddns.net:6911/anis1/mpegts
+#EXTINF:-1,Anis FM Low
+http://anisfmlow.ddns.net
+#EXTINF:-1,Anis FM 2 Low
+http://anisfm2low.ddns.net
+@iiNEYMAR 
+#EXTINF:-1,Anis FM 3 Low
+http://anisfm3low.ddns.net
+
+#EXTINF:-1,Hamid FM 1
+http://hamidfm1.ddns.net:8081/HamidFM1
+#EXTINF:-1,Hamid FM 2
+http://hamidfm2.ddns.net:8081/HamidFM2
+@iiNEYMAR 
+#EXTINF:-1,Hamid FM 3
+http://hamidfm3.ddns.net:8081/HamidFM3
+#EXTINF:-1,Hamid FM 4
+http://hamidfm1.ddns.net:8084/HamidFM4
+#EXTINF:-1,Hamid FM 5
+http://hamidfm1.ddns.net:8085/HamidFM5
+#EXTINF:-1,Hamid FM 6
+http://hamidfm1.ddns.net:8086/HamidFM6
+#EXTINF:-1,Hamid FM 7
+http://hamidfm1.ddns.net:8087/HamidFM7
+#EXTINF:-1,Hamid FM 8
+http://hamidfm1.ddns.net:8088/HamidFM8
+
+#EXTINF:-1,Sportify AD Premium 1 Audio
+http://sportify-live.ddns.net:6911/Sportify-Italy-1/mpegts
+#EXTINF:-1,Sportify AD Premium 2 Audio
+http://sportify-live.ddns.net:6911/Sportify-Italy-2/mpegts
+#EXTINF:-1,Sportify SSC 1 Audio
+http://sportify-live.ddns.net:6911/Sportify-SSC-1/mpegts
+#EXTINF:-1,Sportify SSC EXTRA 1 Audio
+http://sportify-live.ddns.net:6911/Sportify-SSC-Extra1/mpegts
+#EXTINF:-1,Sportify beIN 1 Audio
+http://sportify-live.ddns.net:6911/Sportify-Live-1/mpegts
+#EXTINF:-1,Sportify beIN 2 Audio
+http://sportify-live.ddns.net:6911/Sportify-Live-2/mpegts
+#EXTINF:-1,Sportify beIN 3 Audio
+http://sportify-live.ddns.net:6911/Sportify-Live-3/mpegts
+#EXTINF:-1,Sportify beIN 4 Audio
+http://sportify-live.ddns.net:6911/Sportify-Live-4/mpegts
+@iiNEYMAR 
+#EXTINF:-1,Sportify beIN 5 Audio
+http://sportify-live.ddns.net:6911/Sportify-Live-5/mpegts
+#EXTINF:-1,Sportify beIN 6 Audio
+http://sportify-live.ddns.net:6911/Sportify-Live-6/mpegts
+#EXTINF:-1,Sportify beIN 7 Audio
+http://sportify-live.ddns.net:6911/Sportify-Live-7/mpegts
+#EXTINF:-1,Sportify beIN 8 Audio
+http://sportify-live.ddns.net:6911/Sportify-Live-8/mpegts
+#EXTINF:-1,Sportify beIN 9 Audio
+http://sportify-live.ddns.net:6911/Sportify-Live-9/mpegts 
+#EXTINF:-1,Sportify beIN XTRA 1 Audio
+https://audio.sportify-fm.live/Sportify-XTRA-1/mpegts
+#EXTINF:-1,Sportify beIN AFC Audio
+https://audio.sportify-fm.live/Sportify-AFC/mpegts
+#EXTINF:-1,Sportify beIN AFC 1 Audio
+https://audio.sportify-fm.live/Sportify-AFC-1/mpegts
+
+#EXTINF:-1,WINK Nova Audio 1
+http://audio.wink-4k.com:8880/WINK-4K-CUS-SP1/mpegts
+#EXTINF:-1,WINK Nova Audio 2
+http://audio.wink-4k.com:8880/WINK-4K-CUS-SP2/mpegts
+#EXTINF:-1,WINK Nova Audio 3
+http://audio.wink-4k.com:8880/WINK-4K-CUS-SP3/mpegts
+#EXTINF:-1,WINK Nova Audio 4
+http://audio.wink-4k.com:8880/WINK-4K-CUS-SP4/mpegts
+@iiNEYMAR 
+#EXTINF:-1,WINK Nova Audio 5
+http://audio.wink-4k.com:8880/WINK-4K-CUS-SP5/mpegts
+#EXTINF:-1,WINK Nova Audio 6
+http://audio.wink-4k.com:8880/WINK-4K-CUS-SP6/mpegts
+#EXTINF:-1,WINK Nova Audio 7
+http://audio.wink-4k.com:8880/WINK-4K-CUS-SP7/mpegts
+#EXTINF:-1,WINK Nova Audio 8
+http://audio.wink-4k.com:8880/WINK-4K-CUS-SP8/mpegts
+#EXTINF:-1,WINK Nova Audio 9
+http://audio.wink-4k.com:8880/WINK-4K-CUS-SP9/mpegts 
+
+
+
